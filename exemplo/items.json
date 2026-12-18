@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Unit R-1 hose",
+      "demand": 780,
+      "capacity": 800,
+      "urgency": 5
+    },
+    {
+      "name": "Unit R-2 hose",
+      "demand": 640,
+      "capacity": 800,
+      "urgency": 4
+    },
+    {
+      "name": "Tanker shuttle",
+      "demand": 950,
+      "capacity": 1200,
+      "urgency": 3
+    },
+    {
+      "name": "Foam tender",
+      "demand": 410,
+      "capacity": 500,
+      "urgency": 4
+    },
+    {
+      "name": "Cooling loop",
+      "demand": 8.8,
+      "capacity": 10.0,
+      "urgency": 5
+    },
+    {
+      "name": "Hydrant feed",
+      "demand": 1500,
+      "capacity": 1600,
+      "urgency": 4
+    }
+  ]
+}
